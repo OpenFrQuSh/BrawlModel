@@ -9373,6 +9373,21 @@
     <None Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\Developer\RiderLink\Resources\Icon128.png">
       <Filter>Plugins\Marketplace\Developer\RiderLink\Resources</Filter>
     </None>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser">
+      <UniqueIdentifier>{17B5F9B8-3AB2-3D7D-86E8-06F40BA57952}</UniqueIdentifier>
+    </Filter>
+    <None Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\LambdaBrowser.uplugin">
+      <Filter>Plugins\Marketplace\LambdaBrowser</Filter>
+    </None>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Resources">
+      <UniqueIdentifier>{69729550-3B37-3ABB-BC68-B041B3A9FDB9}</UniqueIdentifier>
+    </Filter>
+    <None Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Resources\ButtonIcon_40x.png">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Resources</Filter>
+    </None>
+    <None Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Resources\Icon128.png">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Resources</Filter>
+    </None>
     <Filter Include="Plugins\Marketplace\PCGLayeredBiomes">
       <UniqueIdentifier>{3D7E0A01-0052-33CF-9C04-D0104A1054BA}</UniqueIdentifier>
     </Filter>
@@ -151608,6 +151623,81 @@
     </ClCompile>
     <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\Developer\RiderLink\Source\RiderShaderInfo\RiderShaderInfo.h">
       <Filter>Plugins\Marketplace\Developer\RiderLink\Source\RiderShaderInfo</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source">
+      <UniqueIdentifier>{EA188672-C23A-387A-B67D-B84D3B10D533}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser">
+      <UniqueIdentifier>{1B422CB2-A133-3BEE-868E-99E14C663972}</UniqueIdentifier>
+    </Filter>
+    <None Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\LambdaBrowser.Build.cs">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser</Filter>
+    </None>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private">
+      <UniqueIdentifier>{3A4D58AA-BDE1-32DE-92B1-A450E5E19911}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private\LambdaBrowser.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private\LambdaWebBrowser.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private\LambdaWebBrowserLibrary.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public">
+      <UniqueIdentifier>{7B90D07C-67DB-3014-A6BF-63FAE575F3A6}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public\LambdaBrowser.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public\LambdaWebBrowser.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public\LambdaWebBrowserLibrary.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser\Public</Filter>
+    </ClInclude>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor">
+      <UniqueIdentifier>{F842A1DC-3354-39C8-8FD0-CBF3970E97AD}</UniqueIdentifier>
+    </Filter>
+    <None Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\LambdaBrowser_Editor.Build.cs">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor</Filter>
+    </None>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private">
+      <UniqueIdentifier>{65193F63-2154-3A63-B858-40799649ADF1}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private\LambdaBrowser_Editor.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private\LambdaBrowser_EditorCommands.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private\LambdaBrowser_EditorLibrary.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private\LambdaBrowser_EditorSettings.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private\LambdaBrowser_EditorStyle.cpp">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Private</Filter>
+    </ClCompile>
+    <Filter Include="Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public">
+      <UniqueIdentifier>{3B2439ED-352B-32FF-BA86-2D258B9F3A33}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public\LambdaBrowser_Editor.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public\LambdaBrowser_EditorCommands.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public\LambdaBrowser_EditorLibrary.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public\LambdaBrowser_EditorSettings.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="F:\unreal\UnrealEngine\UE_5.3\UE_5.3\Engine\Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public\LambdaBrowser_EditorStyle.h">
+      <Filter>Plugins\Marketplace\LambdaBrowser\Source\LambdaBrowser_Editor\Public</Filter>
     </ClInclude>
     <Filter Include="Plugins\Marketplace\PCGLayeredBiomes\Source">
       <UniqueIdentifier>{72A72C5E-42E6-3ED3-803A-BF8C6B96B0E8}</UniqueIdentifier>

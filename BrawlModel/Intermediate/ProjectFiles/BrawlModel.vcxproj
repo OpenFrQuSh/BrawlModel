@@ -110,8 +110,10 @@
     <None Include="..\..\Source\BrawlModel.Target.cs"/>
     <None Include="..\..\Source\BrawlModelEditor.Target.cs"/>
     <None Include="..\..\.ignore"/>
+    <None Include="..\..\.vsconfig"/>
     <None Include="..\..\BrawlModel.code-workspace"/>
     <None Include="..\..\BrawlModel.sln.DotSettings.user"/>
+    <None Include="..\..\West_Tank_M1A1Abrams.png"/>
     <None Include="..\..\Config\DefaultEditor.ini"/>
     <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini"/>
     <None Include="..\..\Config\DefaultEngine.ini"/>
@@ -124,6 +126,12 @@
       <AdditionalOptions>$(ClCompile_AdditionalOptions)</AdditionalOptions>
     </ClCompile>
     <ClInclude Include="..\..\Source\BrawlModel\BrawlModel.h"/>
+    <ClCompile Include="..\..\Source\BrawlModel\Private\OnlineSubsystem\BluePrintCheckSessionStatusAsync.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles)</ForcedIncludeFiles>
+      <AdditionalOptions>$(ClCompile_AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\BrawlModel\Private\OnlineSubsystem\BluePrintCheckSessionStatusAsync.h"/>
     <ClCompile Include="..\..\Source\BrawlModel\Private\OnlineSubsystem\GameSessionSubsystem.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles)</ForcedIncludeFiles>

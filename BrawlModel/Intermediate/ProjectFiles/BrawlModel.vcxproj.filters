@@ -12,8 +12,10 @@
       <Filter>Source</Filter>
     </None>
     <None Include="..\..\.ignore" />
+    <None Include="..\..\.vsconfig" />
     <None Include="..\..\BrawlModel.code-workspace" />
     <None Include="..\..\BrawlModel.sln.DotSettings.user" />
+    <None Include="..\..\West_Tank_M1A1Abrams.png" />
     <Filter Include="Config">
       <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
     </Filter>
@@ -50,6 +52,12 @@
     <Filter Include="Source\BrawlModel\Private\OnlineSubsystem">
       <UniqueIdentifier>{2EB5CD21-C8C1-3D55-B81B-9924ADECB63F}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\BrawlModel\Private\OnlineSubsystem\BluePrintCheckSessionStatusAsync.cpp">
+      <Filter>Source\BrawlModel\Private\OnlineSubsystem</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\BrawlModel\Private\OnlineSubsystem\BluePrintCheckSessionStatusAsync.h">
+      <Filter>Source\BrawlModel\Private\OnlineSubsystem</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\BrawlModel\Private\OnlineSubsystem\GameSessionSubsystem.cpp">
       <Filter>Source\BrawlModel\Private\OnlineSubsystem</Filter>
     </ClCompile>
